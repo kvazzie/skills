@@ -1,0 +1,3 @@
+interface:
+  display_name: "Scaffold"
+  short_description: "Build a minimal, legible project that shows how something works in code"
