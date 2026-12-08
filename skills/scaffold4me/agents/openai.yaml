@@ -1,0 +1,5 @@
+interface:
+  display_name: "Scaffold for Me"
+  short_description: "Scaffold, set up, and trace user actions to code"
+policy:
+  allow_implicit_invocation: false
