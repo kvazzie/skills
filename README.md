@@ -28,6 +28,10 @@ An automatically invoked skill for trying something hands-on as a user, such as 
 
 The explicit workflow for wanting both views. It runs `scaffold` and then `setup4me` on the same project. It then traces each user action to the line of code that handles it, and adds a fast experiment loop: a `dev` watch command, a `poke` command, and a few small edits to try.
 
+### `semantic-diff`
+
+An automatically invoked skill for reporting a change-set as a semantic pseudo-diff: before/after state grouped by project area, for a reader who treats the implementation as a black box. It fires when the user asks what changed, after implementing or fixing something, and in handoffs or review summaries for someone who was not present for the before-state. It is not literal `git diff` output, code review, or a changelog.
+
 ## Install
 
 List the skills:
@@ -45,7 +49,8 @@ npx skills add kvazzie/skills \
   --skill establish-testing \
   --skill scaffold \
   --skill setup4me \
-  --skill scaffold4me
+  --skill scaffold4me \
+  --skill semantic-diff
 ```
 
 Use the setup workflow once without installing it:
