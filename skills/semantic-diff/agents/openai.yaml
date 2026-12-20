@@ -1,0 +1,3 @@
+interface:
+  display_name: "Semantic Diff"
+  short_description: "Describe changes as before/after state grouped by project area"
